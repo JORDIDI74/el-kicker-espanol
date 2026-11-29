@@ -19,7 +19,9 @@ y las decisiones pendientes.
 - `assets/`: imágenes, vídeos y estas hojas, que se cargan en este orden: `landing-refresh.css`,
   `classic-cover.css` (portada) y `polish.css`. **Los ajustes nuevos van en `polish.css`**, que al ser la última
   gana a las demás. `photo-viewer.js` y `photo-viewer.css` son el visor de fotos.
-- `Fotos Videos/`: material bruto (originales). No se sube a GitHub (`.gitignore`); su única copia de seguridad es Dropbox.
+- `Fotos Videos/`: material bruto (originales), una subcarpeta por partido con el formato `AAAA-MM-DD Rival` (por ejemplo, `2026-11-28 ULM`).
+  Las copias repetidas van a `_duplicados (revisar antes de borrar)/`; no se borra nada sin permiso de la familia.
+  No se sube a GitHub (`.gitignore`); su única copia de seguridad es Dropbox.
 - Secciones, por su `id`: `top` (portada), banda «Ahora», `temporada`, `historia`, `video`, `palmares`, `scouting`,
   `prensa`, `trayectoria`, `galeria`, `keyart`, `sueno`, `instagram`, `contacto`.
   Si añades una sección, añádela también al menú de escritorio (`.navlinks` o `.nav-more-list`) y al de móvil (`.menu-grid`).
