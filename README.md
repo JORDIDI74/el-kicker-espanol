@@ -59,7 +59,7 @@ El 29-11-2026 se auditó la web (velocidad, uso en móvil, accesibilidad, buscad
 
 ## Créditos de fotografía
 
-Fotos de terceros: `ps-helmet.jpg`, Wally Wimpy Sports; `gw-kick.jpg` y `gw-hug.jpg`, TML – Through Melissa's Lens; las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg` y `ps-stadium.jpg`), de otro fotógrafo; carteles y fotos oficiales, Marshall Athletics. El pie de página los cita. Vídeos de terceros: `app-54-boot.mp4`, Tailgate Pros (con enlace al original); `ulm-fgs.mp4`, imágenes de la retransmisión de ESPN+.
+Fotos de terceros: `ps-helmet.jpg`, Wally Wimpy Sports (crédito también en su pie de foto desde el 29-11-2026); `gw-kick.jpg` y `gw-hug.jpg`, TML – Through Melissa's Lens; las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg` y `ps-stadium.jpg`), de otro fotógrafo; carteles y fotos oficiales, Marshall Athletics. El pie de página los cita. Vídeos de terceros: `app-54-boot.mp4`, Tailgate Pros (con enlace al original); `ulm-fgs.mp4`, imágenes de la retransmisión de ESPN+.
 
 ## Revisión independiente (29-11-2026)
 
