@@ -2,6 +2,7 @@
 <html lang="es" data-lang="es">
 <head>
 <meta charset="UTF-8" />
+<script>(function(){var l=null;try{l=localStorage.getItem('kelang')}catch(e){}if(l!=='en'&&l!=='es')l=(navigator.language||'es').toLowerCase().indexOf('en')===0?'en':'es';var r=document.documentElement;r.setAttribute('data-lang',l);r.lang=l})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Jorge Díaz Nicolás | El Kicker Español · Marshall, NCAA D-I</title>
 <meta name="description" content="Jorge Díaz Nicolás, kicker #41 de Marshall (NCAA D-I FBS): récord histórico de 5 field goals en un partido, Lou Groza «Star of the Week» y máximo anotador del equipo en 2026." />
@@ -33,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/photo-viewer.css">
+<link rel="stylesheet" href="assets/photo-viewer.css?v=20261129">
 <style>
 :root{
   --ink:#080a0f; --ink2:#0d111a; --panel:#11161f; --card:#141a25;
@@ -597,9 +598,9 @@ a.prize:hover{border-color:var(--gold);transform:translateY(-2px)}
 @media(max-width:900px){.honor--wide,.honor--plaque{grid-template-columns:1fr}}
 @media(max-width:680px){.hs-visuals{grid-template-columns:repeat(2,minmax(0,1fr))}.hs-visuals .hs-banner{grid-column:1/-1}.era-head{display:block;margin-top:48px}.era-head a{display:inline-block;margin-top:12px}.honor-cards{grid-template-columns:1fr}.honor-body,.honor--wide .honor-body{padding:16px 16px 18px}}
 </style>
-<link rel="stylesheet" href="assets/landing-refresh.css">
-<link rel="stylesheet" href="assets/classic-cover.css">
-<link rel="stylesheet" href="assets/polish.css">
+<link rel="stylesheet" href="assets/landing-refresh.css?v=20261129">
+<link rel="stylesheet" href="assets/classic-cover.css?v=20261129">
+<link rel="stylesheet" href="assets/polish.css?v=20261129">
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
@@ -1243,7 +1244,9 @@ a.prize:hover{border-color:var(--gold);transform:translateY(-2px)}
 <script>(function(){
   /* Instagram solo se carga al acercarse a su sección; los pósteres de los vídeos, igual */
   var q=document.querySelectorAll('blockquote.instagram-media'),v=document.querySelectorAll('video[data-poster]');
-  function ig(){var s=document.createElement('script');s.async=true;s.src='https://www.instagram.com/embed.js';
+  function ig(){var s=document.createElement('script'),bx=document.querySelectorAll('.ig-embed');s.async=true;s.src='https://www.instagram.com/embed.js';
+    [].forEach.call(bx,function(e){e.classList.add('ig-loading');});
+    s.onerror=function(){[].forEach.call(bx,function(e){e.classList.remove('ig-loading');});};
     s.onload=function(){setTimeout(function(){[].forEach.call(document.querySelectorAll('iframe.instagram-media'),function(f){if(!f.title)f.title='Instagram';});},4000);};
     document.body.appendChild(s);}
   function poster(el){el.poster=el.getAttribute('data-poster');el.removeAttribute('data-poster');}
@@ -1254,16 +1257,17 @@ a.prize:hover{border-color:var(--gold);transform:translateY(-2px)}
 <script>
 const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40));
-const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hasIO='IntersectionObserver' in window;
+const io=hasIO?new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function countUp(el){
   const t=+el.dataset.count, dur=1400, s=performance.now();
   function tick(now){const p=Math.min((now-s)/dur,1);const e=1-Math.pow(1-p,3);el.textContent=Math.round(t*e);if(p<1)requestAnimationFrame(tick);}
   requestAnimationFrame(tick);
 }
-const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){countUp(e.target);cio.unobserve(e.target)}})},{threshold:.6});
-if(!calm)document.querySelectorAll('[data-count]').forEach(el=>{el.textContent='0';cio.observe(el)});
+const cio=hasIO?new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){countUp(e.target);cio.unobserve(e.target)}})},{threshold:.25}):null;
+if(!calm&&cio)document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 </script>
 <script>(function(){
