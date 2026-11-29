@@ -12,7 +12,7 @@ Los datos fechados aparecen en la portada, la banda de actualidad, el palmarés 
 
 ## Fotos y vídeos
 
-Las fotos JPG y los vídeos MP4 se sirven desde `assets/`. No existe integración con Dropbox en este repositorio. Instagram se inserta desde su servicio externo. Los botones con `data-photo` usan el visor compartido de `assets/photo-viewer.js` y `assets/photo-viewer.css`.
+Las fotos JPG y los vídeos MP4 se sirven desde `assets/`. No existe integración con Dropbox en este repositorio. Instagram se inserta desde su servicio externo. La galería (`#galeria`) abre con dos fotos de la temporada 2026 tomadas del [Instagram de Jorge](https://www.instagram.com/p/Df5GI2skwgJ/) (18-11-2026, añadidas a petición de la familia): `assets/mu-smile-bw.jpg` y `assets/mu-kick-appstate.jpg`, redimensionadas y sin metadatos. Los botones con `data-photo` usan el visor compartido de `assets/photo-viewer.js` y `assets/photo-viewer.css`.
 
 El montaje **Marshall–Missouri State** procede del archivo facilitado en Dropbox. La copia publicada en `assets/marshall-missouri-state-fg.mp4` conserva el audio y está optimizada a H.264/AAC, 720p y 30 fps (aprox. 20 MB frente a 75 MB del original). El vídeo usa `preload="none"` y una portada JPG para evitar una descarga automática al abrir la landing.
 
