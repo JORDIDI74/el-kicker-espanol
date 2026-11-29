@@ -35,7 +35,7 @@
 .feat-video video{aspect-ratio:810/1154;width:min(100%,calc(76vh*810/1154));height:auto}
 .clip img,.keyart .poster{height:auto}
 .keyart .poster{width:min(560px,92%,calc(88vh*1024/1299))}
-.ig-embed{min-height:640px}
+.ig-embed{min-height:640px;align-items:center}
 
 /* --- Banda «Ahora» en ordenador: texto junto a la foto, sin hueco vacío --- */
 @media(min-width:901px){
