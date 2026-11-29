@@ -28,7 +28,7 @@ La sección **Temporada 2026** (`#temporada`) resume el partido Marshall 36–35
 
 El material bruto (`Fotos Videos/`) está excluido del repositorio en `.gitignore`.
 
-`assets/gw-jorge.mp4` (aprox. 19 MB, 912×512, 30 fps, con sonido) es el montaje del partido ante Gardner-Webb centrado en Jorge, con repeticiones del field goal ganador; sustituye al vídeo resumen general de Marshall. La sección muestra los 12 partidos del más reciente al primero (los 8 primeros, plegados en un desplegable) y el próximo partido (el bowl, pendiente de anunciar): **revisar tras cada jornada**.
+`assets/gw-jorge.mp4` (aprox. 16 MB, 912×512, 30 fps, 1:27, con sonido) es el montaje del partido ante Gardner-Webb centrado en Jorge, con repeticiones del field goal ganador; sustituye al vídeo resumen general de Marshall. Se codifica desde el original `Jorge_con_sonido.MP4` del material bruto, sin sus primeros 8,9 segundos (jugadas en las que no aparece Jorge; corte del 29-11-2026). En `index.html` se enlaza como `gw-jorge.mp4?v=2`: al sustituir un vídeo sin cambiarle el nombre, sube ese número para que los navegadores no sirvan la copia antigua. La sección muestra los 12 partidos del más reciente al primero (los 8 primeros, plegados en un desplegable) y el próximo partido (el bowl, pendiente de anunciar): **revisar tras cada jornada**.
 
 ## Palmarés
 
