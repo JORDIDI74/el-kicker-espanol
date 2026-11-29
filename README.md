@@ -26,7 +26,7 @@ La sección **Temporada 2026** (`#temporada`) resume el partido Marshall 36–35
 
 `assets/ulm-fgs.mp4` (aprox. 4 MB, 960×594, 30 fps, con sonido) es el montaje de los dos field goals de Jorge en ULM (47 y 42 yardas, 28-11-2026), hecho a partir de las dos grabaciones de la retransmisión de ESPN+ guardadas en `Fotos Videos/`.
 
-`assets/app-54-boot.mp4` (aprox. 3 MB, 960×910, con su música) es el vídeo del field goal de 54 yardas ante App State grabado desde la grada por Tailgate Pros ([reel original](https://www.instagram.com/reel/DfxW7VIyowq/)). Procede de la grabación de pantalla facilitada por la familia, sin los dos primeros segundos (se veían los iconos de Instagram). Se publica alojado en la web, con crédito y enlace al original, por decisión de la familia (29-11-2026); sustituye a la inserción de Instagram. Si alguna vez llega una reclamación de derechos por el vídeo o por la música, basta con borrar ese archivo y su bloque en `index.html`.
+`assets/app-54-boot.mp4` (aprox. 3 MB, 960×910, con sonido) es el vídeo del field goal de 54 yardas ante App State grabado desde la grada por Tailgate Pros ([reel original](https://www.instagram.com/reel/DfxW7VIyowq/)). Se publica alojado en la web, con crédito y enlace al original (29-11-2026); sustituye a la inserción de Instagram. Su bloque en `index.html` es `<figure class="fan-clip">`.
 
 El material bruto (`Fotos Videos/`) está excluido del repositorio en `.gitignore`.
 
@@ -50,21 +50,27 @@ La sección «Marca y colaboraciones» se retiró de la landing el 4-11-2026 a p
 
 El 29-11-2026 se auditó la web (velocidad, uso en móvil, accesibilidad, buscadores y exactitud de datos) y se aplicaron estos cambios:
 
-- **Velocidad.** Al abrir la página ya no se descarga ningún vídeo (antes, cinco vídeos con `preload="metadata"` sumaban unos 25 MB). Todos los vídeos llevan `preload="none"` y un póster que se pide al acercarse (`data-poster`); se añadieron pósteres a los cinco que no tenían (`assets/poster-win-ot.jpg`, `poster-alabama-visit.jpg`, `poster-virginia-gameday.jpg`, `poster-marshall-fg.jpg` y `poster-marshall-indoor.jpg`). Las imágenes llevan `loading="lazy"` y el script de Instagram solo se carga al acercarse a su sección. La carga inicial queda por debajo de 1 MB.
-- **Accesibilidad y móvil.** Todo en `assets/polish.css` (se carga la última) y en los scripts del final de `index.html`: el contenido se ve aunque falle JavaScript o al imprimir, las galerías aparecen también con el móvil en horizontal, el botón «Menú» y el conmutador de idioma miden 44 px y tienen nombre para lectores de pantalla, hay enlace «Saltar al contenido», un `<main>`, encabezados sin saltos de nivel, foco de teclado visible, pies de foto con contraste suficiente y textos alternativos en inglés (`data-en`).
+- **Velocidad.** Al abrir la página ya no se descarga ningún vídeo (antes, cinco vídeos que suman 25 MB empezaban a descargarse solo para leer sus datos). Todos los vídeos llevan `preload="none"` y un póster que se pide al acercarse (`data-poster`); se añadieron pósteres a los cinco que no tenían (`assets/poster-win-ot.jpg`, `poster-alabama-visit.jpg`, `poster-virginia-gameday.jpg`, `poster-marshall-fg.jpg` y `poster-marshall-indoor.jpg`). Las imágenes llevan `loading="lazy"` y el script de Instagram solo se carga al acercarse a su sección. La carga inicial queda por debajo de 1 MB.
+- **Accesibilidad y móvil.** Casi todo en `assets/polish.css` (se carga la última); también hay retoques en el CSS en línea de `index.html`, en `classic-cover.css` y `landing-refresh.css`, y en los scripts del final de `index.html`: el contenido se ve aunque falle JavaScript o al imprimir, las galerías aparecen también con el móvil en horizontal, el botón «Menú» y el conmutador de idioma miden 44 px y tienen nombre para lectores de pantalla, hay enlace «Saltar al contenido», un `<main>`, encabezados sin saltos de nivel, foco de teclado visible, pies de foto con contraste suficiente y textos alternativos en inglés (`data-en`).
 - **Buscadores y enlaces compartidos.** Icono de pestaña (`assets/favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`), datos estructurados (`application/ld+json`, tipo `Person`) y una página `404.html`.
 - **Contenido.** El liderato de la Sun Belt pasa a ser un dato con fecha; la ficha de South Alabama cuenta los dos field goals fallados (49 y 27 yardas) y la de Gardner-Webb el de 34; la historia de Catoctin se ajusta al reportaje del Frederick News-Post que la propia web reproduce (primer triunfo en playoffs desde 2019); «Versatilidad» distingue instituto y Marshall; los retos y la proyección hablan ya del bowl y de 2027.
 - **Foto corregida.** `assets/ps-attendance.jpg` mostraba por error una foto del partido de Gardner-Webb con el pie «108.489 espectadores». Ahora es la foto real del marcador de Beaver Stadium (original en `Fotos Videos/`, «Foto 6-9-26, 6 02 57.jpg»).
-- **Rejillas de fotos sin huecos.** Para que no queden celdas vacías, `gw-final.jpg` es alta (`g-tall`) y `hero-kick.jpg` ancha (`g-wide`). Si añades o quitas una foto, el total de celdas de cada rejilla debe seguir siendo múltiplo de 4 (una foto alta o ancha cuenta por dos).
+- **Rejillas de fotos sin huecos.** Para que no queden celdas vacías, `gw-final.jpg` es alta (`g-tall`) y `hero-kick.jpg` ancha (`g-wide`). Si añades o quitas una foto, el total de celdas de cada rejilla debe seguir siendo múltiplo de 4 (una foto alta o ancha cuenta por dos). Es condición necesaria, no garantía: después del cambio, mira la rejilla a 390 px y a 1280 px.
 
 ## Créditos de fotografía
 
-Varias fotos publicadas son de fotógrafos ajenos a la familia y se tomaron de redes sociales: `ps-helmet.jpg` es de Wally Wimpy Sports (la copia publicada está recortada y no muestra su marca), `gw-kick.jpg` y `gw-hug.jpg` son de TML – Through Melissa's Lens (conservan su marca), y las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg`, `ps-stadium.jpg`) son de un fotógrafo profesional sin identificar. Los carteles y fotos oficiales son de Marshall Athletics. El pie de página cita a estos autores; pedirles permiso expreso sigue pendiente de decisión de la familia.
+Fotos de terceros: `ps-helmet.jpg`, Wally Wimpy Sports; `gw-kick.jpg` y `gw-hug.jpg`, TML – Through Melissa's Lens; las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg` y `ps-stadium.jpg`), de otro fotógrafo; carteles y fotos oficiales, Marshall Athletics. El pie de página los cita. Vídeos de terceros: `app-54-boot.mp4`, Tailgate Pros (con enlace al original); `ulm-fgs.mp4`, imágenes de la retransmisión de ESPN+.
 
-## Pendiente de decidir por la familia
+## Revisión independiente (29-11-2026)
 
-- **Portada.** La foto de portada (`assets/hero-bw.jpg`) es de la etapa de Virginia (dorsal #92) bajo el rótulo «Marshall #41». Alternativa ya en el repositorio: `assets/mu-smile-bw.jpg` (blanco y negro, con la camiseta #41 de Marshall).
-- **Contacto.** La sección solo enlaza a Instagram y X; falta un correo o un formulario para prensa y entrenadores.
-- **Reportaje reproducido.** `assets/secret-weapon.html` copia entero un artículo del Frederick News-Post con su foto; lo prudente sería dejar un extracto y enlazar al original.
-- **Premios duplicados.** Los premios de 2026 aparecen en «Temporada 2026» y en «Palmarés».
-- **Longitud.** La página mide unas 43 pantallas de móvil; se podría plegar la rejilla de fotos de septiembre o reordenar secciones (scouting y prensa quedan muy abajo).
+Tres revisiones independientes del trabajo anterior (aspecto, código y textos) encontraron estos fallos, ya corregidos:
+
+- **Banda «Ahora».** El texto junto a la foto se aplastaba entre 901 y 1199 px de ancho (tabletas en horizontal, ventanas estrechas). Ahora solo se colocan lado a lado a partir de 1200 px.
+- **Saltos al usar el menú.** El vídeo vertical de «Vídeo» no reservaba su hueco antes de cargar el póster y la página se desplazaba.
+- **Cifras animadas.** Se leían como 0 al imprimir; ya no se ponen a 0 al cargar.
+- **Instagram.** Si el visitante lo tiene bloqueado, ya no queda un hueco en blanco.
+- **Idioma.** Se decide antes de pintar la página; las hojas de estilo llevan número de versión (`?v=20261129`): súbelo cuando cambies una hoja.
+- **Textos.** El bowl ya no se describe como «su primer partido de postemporada» (jugó playoffs en el instituto); la tarjeta del Lou Groza de «Temporada» dice «destacados por», no «elegidos para»; «segunda temporada como titular» en lugar de «en la FBS» (2025 fue año de redshirt en Virginia); la anécdota del patio y la línea de 2023 se ajustan al reportaje; el vídeo de ULM cita a ESPN+; las tarjetas de partido llevan el mes con punto (`28 nov.`).
+- **Metadatos.** Se quitaron los datos EXIF que conservaban cinco fotos (`award-daughtridge.jpg`, `award-powerhour.jpg`, `award-ricktoms.jpg`, `g-alabama.jpg` y `g-dad-fsu.jpg`), sin recomprimir la imagen.
+
+Las decisiones pendientes de la familia y el inventario del material bruto no están en este repositorio, que es público: se guardan en `NOTAS-PRIVADAS.md`, en la carpeta del ordenador (ese archivo está en `.gitignore`).

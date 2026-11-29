@@ -19,3 +19,6 @@ Fotos Videos/
 
 # Ajustes locales de Claude Code
 .claude/settings.local.json
+
+# Notas internas (inventario del material bruto y decisiones pendientes): solo en el ordenador
+/NOTAS-PRIVADAS.md
