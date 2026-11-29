@@ -22,6 +22,10 @@ Para previsualizar los cambios en local, sirve la carpeta raíz con un servidor 
 
 La sección **Temporada 2026** (`#temporada`) resume el partido Marshall 36–35 Gardner-Webb (26-09-2026, FG ganador de 32 yardas a 3 s del final y FG de 54 yardas), las fichas de los cuatro primeros partidos y 10 fotos de septiembre. `assets/gw-winner.mp4` (aprox. 12 MB) es una copia H.264/AAC 720p de la grabación facilitada. Las fotos se publican sin metadatos EXIF/GPS. Fuentes: [acta oficial](https://herdzone.com/documents/download/2026/9/26/47912.PDF), [crónica oficial de Marshall](https://herdzone.com/news/2026/9/26/marshall-football-tops-gardner-webb-in-homecoming-thriller) y [WV MetroNews](https://wvmetronews.com/2026/09/26/marshall-survives-scare-nips-gardner-webb-36-35/).
 
+`assets/ulm-fgs.mp4` (aprox. 4 MB, 960×594, 30 fps, con sonido) es el montaje de los dos field goals de Jorge en ULM (47 y 42 yardas, 28-11-2026), hecho a partir de las dos grabaciones de la retransmisión de ESPN+ guardadas en `Fotos Videos/`.
+
+`assets/app-54-boot.mp4` (aprox. 3 MB, 960×910, con su música) es el vídeo del field goal de 54 yardas ante App State grabado desde la grada por Tailgate Pros ([reel original](https://www.instagram.com/reel/DfxW7VIyowq/)). Procede de la grabación de pantalla facilitada por la familia, sin los dos primeros segundos (se veían los iconos de Instagram). Se publica alojado en la web, con crédito y enlace al original, por decisión de la familia (29-11-2026); sustituye a la inserción de Instagram. Si alguna vez llega una reclamación de derechos por el vídeo o por la música, basta con borrar ese archivo y su bloque en `index.html`.
+
 El material bruto (`Fotos Videos/`) está excluido del repositorio en `.gitignore`.
 
 `assets/gw-jorge.mp4` (aprox. 19 MB, 912×512, 30 fps, con sonido) es el montaje del partido ante Gardner-Webb centrado en Jorge, con repeticiones del field goal ganador; sustituye al vídeo resumen general de Marshall. La sección muestra los 12 partidos del más reciente al primero (los 8 primeros, plegados en un desplegable) y el próximo partido (el bowl, pendiente de anunciar): **revisar tras cada jornada**.

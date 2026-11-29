@@ -540,6 +540,11 @@ a.prize:hover{border-color:var(--gold);transform:translateY(-2px)}
 @media(min-width:901px){.menu-panel{display:none!important}}
 @media(max-width:380px){.mb-tx{display:none}.menu-btn{padding:9px 11px}.menu-grid{grid-template-columns:1fr}}
 #galeria .grid-gal{grid-auto-flow:row dense}
+.game-screen[style*="--ar"] video{aspect-ratio:var(--ar);height:auto}
+.fan-clip{margin:0 auto;max-width:640px}
+.fan-clip video{display:block;width:100%;height:auto;aspect-ratio:960/910;background:#000;border:1px solid var(--line2);border-radius:8px}
+.fan-clip figcaption{margin-top:8px;text-align:right;font:600 .68rem "Oswald",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fan-clip figcaption a{color:var(--gold)}
 </style>
 <link rel="stylesheet" href="assets/landing-refresh.css">
 <link rel="stylesheet" href="assets/classic-cover.css">
@@ -693,12 +698,14 @@ a.prize:hover{border-color:var(--gold);transform:translateY(-2px)}
     </details>
     <p class="next-game rv"><span class="l-es">Próximo partido: <b>el bowl de Marshall</b> · rival, sede y fecha pendientes de anunciar.</span><span class="l-en">Next game: <b>Marshall's bowl game</b> · opponent, site and date to be announced.</span></p>
 
-    <div class="sub-h rv"><span class="l-es">App State · el field goal de 54 yardas, desde la grada · vídeo de Tailgate Pros 🔊</span><span class="l-en">App State · the 54-yard field goal, from the stands · video by Tailgate Pros 🔊</span></div>
-    <div class="ig-embed rv">
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfxW7VIyowq/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:14px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:0 auto;max-width:400px;min-width:300px;padding:0;width:99.375%">
-        <a href="https://www.instagram.com/reel/DfxW7VIyowq/" target="_blank" rel="noopener" style="display:block;padding:24px;color:#111;font-family:sans-serif;text-align:center">Ver el field goal de 54 yardas en Instagram →</a>
-      </blockquote>
-    </div>
+    <div class="sub-h rv"><span class="l-es">ULM · los field goals de 47 y 42 yardas · 28-nov · activa el sonido 🔊</span><span class="l-en">ULM · the 47- and 42-yard field goals · Nov 28 · sound on 🔊</span></div>
+    <div class="game-screen gw-hype rv" style="--ar:960/594"><video controls playsinline preload="none" poster="assets/poster-ulm-fgs.jpg" width="960" height="594"><source src="assets/ulm-fgs.mp4" type="video/mp4"></video></div>
+
+    <div class="sub-h rv"><span class="l-es">App State · el field goal de 54 yardas, desde la grada · activa el sonido 🔊</span><span class="l-en">App State · the 54-yard field goal, from the stands · sound on 🔊</span></div>
+    <figure class="fan-clip rv">
+      <video controls playsinline preload="none" poster="assets/poster-app-54-boot.jpg" width="960" height="910"><source src="assets/app-54-boot.mp4" type="video/mp4"></video>
+      <figcaption><span class="l-es">Vídeo:</span><span class="l-en">Video:</span> <a href="https://www.instagram.com/reel/DfxW7VIyowq/" target="_blank" rel="noopener">Tailgate Pros · Instagram ↗</a></figcaption>
+    </figure>
 
     <div class="sub-h rv"><span class="l-es">Gardner-Webb · el field goal ganador, con repeticiones · activa el sonido 🔊</span><span class="l-en">Gardner-Webb · the game-winner, with replays · sound on 🔊</span></div>
     <div class="game-screen gw-hype rv"><video controls playsinline preload="none" poster="assets/poster-gw-jorge.jpg"><source src="assets/gw-jorge.mp4" type="video/mp4"></video></div>
