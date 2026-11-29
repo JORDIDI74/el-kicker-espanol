@@ -26,6 +26,8 @@ La sección **Temporada 2026** (`#temporada`) resume el partido Marshall 36–35
 
 `assets/ulm-fgs.mp4` (aprox. 4 MB, 960×594, 30 fps, con sonido) es el montaje de los dos field goals de Jorge en ULM (47 y 42 yardas, 28-11-2026), hecho a partir de las dos grabaciones de la retransmisión de ESPN+ guardadas en `Fotos Videos/`.
 
+`assets/app-54-espn.mp4` (aprox. 5 MB, 720×900, 21 s, con sonido) es el vídeo oficial de Marshall Football del field goal de 54 yardas ante App State, con imágenes de la retransmisión de ESPN ([publicación original](https://www.instagram.com/herd_fb/p/DfvlmK8lJzQ/), 14-11-2026). Se añadió el 29-11-2026, delante del vídeo de la grada. El rótulo de ESPN dice «53-yard attempt»; la estadística oficial de Marshall (play-by-play: 2º cuarto, 14:58) y su publicación dicen 54, y así lo indica el pie del vídeo. Del field goal de 54 ante Gardner-Webb (1er cuarto, 6:51) no se ha encontrado ningún vídeo accesible: estaría en el resumen de ESPN, en el canal de YouTube de Marshall Athletics o en el diferido de ESPN+.
+
 `assets/app-54-boot.mp4` (aprox. 3 MB, 960×910, con sonido) es el vídeo del field goal de 54 yardas ante App State grabado desde la grada por Tailgate Pros ([reel original](https://www.instagram.com/reel/DfxW7VIyowq/)). Se publica alojado en la web, con crédito y enlace al original (29-11-2026); sustituye a la inserción de Instagram. Su bloque en `index.html` es `<figure class="fan-clip">`.
 
 El material bruto (`Fotos Videos/`) está excluido del repositorio en `.gitignore`.

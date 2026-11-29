@@ -83,3 +83,8 @@
   .hero-left{padding-top:96px}
   .hero-identity{display:none}
 }
+
+/* --- Vídeo oficial del 54 ante App State (vertical, 720×900) --- */
+.official-clip{max-width:440px}
+.fan-clip.official-clip video{aspect-ratio:720/900}
+.official-clip figcaption{text-align:center;line-height:1.6}
