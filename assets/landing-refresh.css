@@ -166,7 +166,7 @@ html[data-lang="es"] .hero-mini .l-en,html[data-lang="en"] .hero-mini .l-es{disp
 .pcard{border-radius:5px;background:#fff;border-color:rgba(7,59,40,.18)}
 .pcard:hover{border-color:var(--herd)}
 .pcard .src{color:var(--herd-dark)}
-.pcard h5{color:#173b2a}
+.pcard h3{color:#173b2a}
 .pcard .arrow{color:var(--herd)}
 
 .tl{background:#0c2e22}

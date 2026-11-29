@@ -1,5 +1,5 @@
 /* Restore the full-bleed photographic cover while keeping the current Marshall copy. */
-header:not(.scrolled){background:rgba(8,10,15,.28);border-bottom-color:transparent}
+header:not(.scrolled){background:rgba(8,10,15,.62);border-bottom-color:transparent}
 header.scrolled{background:rgba(8,10,15,.88)}
 
 .hero{

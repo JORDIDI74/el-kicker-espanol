@@ -1,0 +1,83 @@
+/* Ajustes de la auditoría de noviembre de 2026 (accesibilidad, móvil y velocidad).
+   Esta hoja se carga la última, así que sus reglas ganan a las de index.html,
+   landing-refresh.css y classic-cover.css cuando tienen el mismo peso. */
+
+/* --- El contenido no puede quedarse invisible al imprimir o guardar como PDF --- */
+@media print{
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  header{position:static!important}
+}
+
+/* --- Enlace «Saltar al contenido» (solo aparece al navegar con teclado) --- */
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:#fff;color:#0b3325;padding:12px 16px;border-radius:0 0 8px 0;font:600 .9rem "Oswald",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.skip:focus{left:0}
+
+/* --- Foco de teclado visible en todas partes --- */
+.langsw{overflow:visible}
+.langsw button:first-child{border-radius:100px 0 0 100px}
+.langsw button:last-child{border-radius:0 100px 100px 0}
+.iv-play:focus-visible,.vert-card video:focus-visible,.honor .photo-trigger:focus-visible,.hs-visuals .photo-trigger:focus-visible{outline-offset:-5px}
+.story :focus-visible,.press :focus-visible,.gal :focus-visible{outline-color:#075d42}
+
+/* --- Pies de foto legibles sobre cualquier imagen --- */
+.act-media .cap,.grid-gal .cap{padding-top:34px;color:#fff;background:linear-gradient(0deg,rgba(8,10,15,.94) 0%,rgba(8,10,15,.82) 58%,rgba(8,10,15,0) 100%)}
+.grid-gal .cap{display:block}
+
+/* --- Enlaces reconocibles como enlaces --- */
+.gal .sec-head p a,.foot a,.discreet a{text-decoration:underline;text-underline-offset:3px}
+
+/* --- Portada: la tilde de «ESPAÑOL» no pisa la línea de arriba --- */
+.hero h1.titlewall .l2{display:inline-block;padding-top:.17em}
+.contact h2 em{display:inline-block;padding-top:.08em}
+
+/* --- Vídeos y carteles: se reserva su hueco antes de que carguen --- */
+.game-screen video,.gw-hype video{height:auto}
+.feat-video video{aspect-ratio:810/1154;width:min(100%,calc(76vh*810/1154));height:auto}
+.clip img,.keyart .poster{height:auto}
+.keyart .poster{width:min(560px,92%,calc(88vh*1024/1299))}
+.ig-embed{min-height:640px}
+
+/* --- Banda «Ahora» en ordenador: texto junto a la foto, sin hueco vacío --- */
+@media(min-width:901px){
+  .now-copy{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:34px;align-items:center}
+  .now-copy .now-photo{grid-row:1 / span 5;margin:0}
+  .now-copy>.label{align-self:end}
+  .now-copy>.now-facts{align-self:start}
+  .menu-panel{max-height:calc(100svh - 71px)}
+}
+
+/* --- Tableta --- */
+@media(min-width:601px){
+  .ig-embed{min-height:885px}
+}
+@media(min-width:601px) and (max-width:900px){
+  .hero-identity b{margin-top:10px}
+}
+
+/* --- Móvil y tableta: controles del tamaño de un dedo --- */
+@media(max-width:900px){
+  .menu-btn{min-height:44px;min-width:44px;justify-content:center}
+  .langsw button{min-height:44px;min-width:40px;padding:0 12px}
+  .hero-source{display:inline-block;padding:12px 0}
+  .hero-route{display:block;width:fit-content;background:rgba(8,10,15,.74);padding:6px 10px 6px 13px}
+}
+
+/* --- Móvil: letra mínima legible y tabla del récord sin cortar --- */
+@media(max-width:600px){
+  .hero-mini span{font-size:.7rem;letter-spacing:.05em}
+  .hero-route{font-size:.68rem;letter-spacing:.1em}
+  .hero .kicker-tag{font-size:.68rem;letter-spacing:.05em}
+  .verified-grid span{font-size:.68rem;letter-spacing:.08em}
+  .game .gdate{font-size:.72rem}
+  .cmp table{min-width:0}
+  .cmp th,.cmp td{padding:10px 8px;font-size:.82rem}
+  .cmp th:nth-child(3),.cmp td:nth-child(3){display:none}
+}
+
+/* --- Móvil en horizontal: la portada cabe en la pantalla --- */
+@media(max-width:900px) and (orientation:landscape) and (max-height:500px){
+  .hero-right .ph{background-size:cover;background-position:60% 18%}
+  .hero,.hero-left{min-height:0}
+  .hero-left{padding-top:96px}
+  .hero-identity{display:none}
+}

@@ -1,3 +1,21 @@
 .DS_Store
 *.log
+
+# Material bruto (originales): solo vive en Dropbox, nunca en GitHub
 Fotos Videos/
+# Vídeos y fotos sueltos en la raíz del proyecto: son originales, no parte de la web
+/*.mov
+/*.MOV
+/*.mp4
+/*.MP4
+/*.jpg
+/*.JPG
+/*.jpeg
+/*.png
+/*.heic
+/*.HEIC
+# Versión antigua de la web guardada como archivo suelto
+/EL KICKER ESPANOL - movil.html
+
+# Ajustes locales de Claude Code
+.claude/settings.local.json
