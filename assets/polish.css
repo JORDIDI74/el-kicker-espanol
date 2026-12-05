@@ -88,3 +88,8 @@
 .official-clip{max-width:440px}
 .fan-clip.official-clip video{aspect-ratio:720/900}
 .official-clip figcaption{text-align:center;line-height:1.6}
+
+/* --- Tarjeta de reconocimiento sin foto, a todo el ancho (All-Sun Belt, 3-12-2026) --- */
+.honor--banner{grid-column:1/-1;border-left:4px solid var(--gold,#eac16a)}
+.honor--banner .honor-body{padding:24px 30px}
+@media(max-width:680px){.honor--banner .honor-body{padding:16px 16px 18px}}
