@@ -61,6 +61,8 @@ El 29-11-2026 se auditó la web (velocidad, uso en móvil, accesibilidad, buscad
 
 ## Créditos de fotografía
 
+Cifras de la franja «De cero a la NCAA» (comprobadas el 6-12-2026; año y equipo añadidos ese día): **2 años**, de su primera patada en Catoctin (otoño de 2023; el Frederick News-Post del 9-11-2023 dice que llevaba tres meses golpeando un balón) a la plantilla de Virginia (2025, ficha de virginiasports.com). **53 yardas**, field goal en el 37–33 de Saint James sobre Allegany del 3-10-2024 (Cumberland Times-News, 4-10-2024); su más largo de 2024, según las fichas de Marshall y Virginia. **45 touchbacks**, temporada 2024 en Saint James (ficha oficial de Marshall: 15 de 19 field goals, máximo de 53). **5 estrellas** de Kohl's como kicker, promoción de 2025, tras el Eastern Showcase del 7-12-2024 (ficha de kohlskicking.com; la hoja de resultados del campus está en el material bruto). Pendiente de fuente: que las 53 yardas sean el récord del condado de Washington y la tabla del récord del Palmarés (47 yardas, 1973, 1984 y 2022).
+
 Fotos de terceros: `ps-helmet.jpg`, Wally Wimpy Sports (crédito también en su pie de foto desde el 29-11-2026); `gw-kick.jpg` y `gw-hug.jpg`, TML – Through Melissa's Lens; las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg` y `ps-stadium.jpg`), de otro fotógrafo; carteles y fotos oficiales, Marshall Athletics. El pie de página los cita. Vídeos de terceros: `app-54-boot.mp4`, Tailgate Pros (con enlace al original); `ulm-fgs.mp4`, imágenes de la retransmisión de ESPN+.
 
 ## Revisión independiente (29-11-2026)
