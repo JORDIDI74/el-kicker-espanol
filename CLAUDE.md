@@ -37,6 +37,8 @@ y las decisiones pendientes.
 
 1. **Cifras solo de fuentes oficiales y con su fecha**: el [PDF acumulado de Marshall](https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/herdzone.com/stats/football/2026/pdf/cume.pdf),
    las crónicas de herdzone.com y las publicaciones oficiales de Marshall (`@herd_fb`).
+   Excepción aceptada por la familia: las clasificaciones de [cfbstats.com](https://cfbstats.com) (puesto nacional o de conferencia),
+   siempre con enlace, la etiqueta «estadística no oficial» y la fecha de los datos.
 2. **No presentes como actual lo que no hayas verificado hoy.** El «nº 1 de la Sun Belt en field goals» solo se cita con su fecha (3-11-2026).
 3. **Lou Groza**: Jorge fue «Star of the Week» (uno de los tres kickers destacados esa semana). No ha ganado el premio; no lo escribas así.
 4. **Los 131 años** (desde 1895) son del récord de 5 field goals en la historia del programa. El **estadio** Joan C. Edwards se abrió en 1991,
