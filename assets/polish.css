@@ -93,3 +93,6 @@
 .honor--banner{grid-column:1/-1;border-left:4px solid var(--gold,#eac16a)}
 .honor--banner .honor-body{padding:24px 30px}
 @media(max-width:680px){.honor--banner .honor-body{padding:16px 16px 18px}}
+
+/* --- Enlaces dentro de las tarjetas de premios (fuente de un dato) --- */
+.prize span a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}

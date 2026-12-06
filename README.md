@@ -61,6 +61,8 @@ El 29-11-2026 se auditó la web (velocidad, uso en móvil, accesibilidad, buscad
 
 ## Créditos de fotografía
 
+Clasificación nacional (6-12-2026): en field goals convertidos de la FBS, Jorge es 12.º empatado con otros cinco kickers (19), según [cfbstats.com](https://cfbstats.com/2026/leader/national/player/split01/category07/sort03.html) con datos a 5-12-2026. cfbstats no es una fuente oficial (las estadísticas oficiales de la NCAA clasifican por field goals por partido y su web bloquea el acceso automático); por eso la web cita la fuente y la fecha. En esa misma tabla, cuatro kickers de la Sun Belt tienen 19: Jorge, Tripp Bryant (Georgia Southern), Morgan Suarez (James Madison) y James London (App State); de ahí «colíder».
+
 Fotos de terceros: `ps-helmet.jpg`, Wally Wimpy Sports (crédito también en su pie de foto desde el 29-11-2026); `gw-kick.jpg` y `gw-hug.jpg`, TML – Through Melissa's Lens; las fotos de acción de Penn State (`ps-kick.jpg`, `ps-bench.jpg`, `ps-setup.jpg` y `ps-stadium.jpg`), de otro fotógrafo; carteles y fotos oficiales, Marshall Athletics. El pie de página los cita. Vídeos de terceros: `app-54-boot.mp4`, Tailgate Pros (con enlace al original); `ulm-fgs.mp4`, imágenes de la retransmisión de ESPN+.
 
 ## Revisión independiente (29-11-2026)
